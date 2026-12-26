@@ -83,3 +83,40 @@ header {
     font-weight: 400;
     color: var(--text-secondary);
 }
+
+.header-right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+}
+
+.create-button {
+    height: 36px;
+    width: fit-content;
+    padding: 0 16px;
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    border-radius: 999px;
+    border: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.create-button:hover {
+    background-color: var(--bg-hover);
+}
+
+.plus-symbol {
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.create-text {
+    font-size: 14px;
+    font-weight: 500;
+}
