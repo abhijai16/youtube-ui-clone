@@ -16,6 +16,7 @@
     --border-color: #303030;
     --accent-color: #ff0000;
     --bg-search: #121212;
+    --border-focus: #1c62b9;
 }
 
 
@@ -123,7 +124,19 @@ header {
     flex: 1 1 0px;
     font-size: 16px;
     padding: 0 16px;
+    transition: border-color 0.2s ease;
 }
+
+.search-input::placeholder {
+    color: var(--text-secondary);
+    opacity: 1;
+}
+
+.search-input:focus {
+    border-color: var(--border-focus);
+    outline: 1px solid var(--border-focus);
+}
+
 
 .search-button {
     display: flex;
@@ -140,11 +153,6 @@ header {
 
 .search-button:hover {
     background-color: var(--bg-hover);
-}
-
-.search-input::placeholder {
-    color: var(--text-secondary);
-    opacity: 1;
 }
 
 .mic-button {
