@@ -15,6 +15,7 @@
     --text-secondary: #aaaaaa;
     --border-color: #303030;
     --accent-color: #ff0000;
+    --bg-search: #121212;
 }
 
 
@@ -112,10 +113,13 @@ header {
     display: flex;
     height: 40px;
     flex: auto;
-
 }
 
 .search-input {
+    background-color: var(--bg-search);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 20px 0 0 20px;
     flex: 1 1 0px;
     font-size: 16px;
     padding: 0 16px;
@@ -124,11 +128,23 @@ header {
 .search-button {
     display: flex;
     width: 64px;
-    border: none;
+    border: 1px solid var(--border-color);
+    border-radius: 0 20px 20px 0;
+    border-left: none;
     background-color: var(--bg-secondary);
     justify-content: center;
     align-items: center;
     cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.search-button:hover {
+    background-color: var(--bg-hover);
+}
+
+.search-input::placeholder {
+    color: var(--text-secondary);
+    opacity: 1;
 }
 
 .mic-button {
@@ -178,11 +194,6 @@ header {
     position: relative;
 }
 
-.notification-button > img {
-    width: 24px;
-    height: 24px;
-}
-
 .notification-button > span {
     background-color: #cc0000;
     color: var(--text-primary);
@@ -202,6 +213,8 @@ header {
     object-fit: cover;
 }
 
+
+/* ==== Group Selectors ==== */
 .header-left,
 .header-right,
 .search-button,
@@ -213,4 +226,11 @@ header {
 .search-form,
 .search-input {
     min-width: 0;
+}
+
+.mic-button > img,
+.search-button > img,
+.notification-button > img {
+    width: 24px;
+    height: 24px;
 }
