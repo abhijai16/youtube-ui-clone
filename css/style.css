@@ -99,6 +99,35 @@ header {
 
 
 /* ==== Header Center ==== */
+.header-center {
+    display: flex;  
+    align-items: center;
+    gap: 12px;
+    width: 700px;
+}
+
+.search-form {
+    display: flex;
+    height: 40px;
+    flex-grow: 1;
+}
+
+.search-input {
+    flex-grow: 1;
+    font-size: 16px;
+    padding: 0 16px;
+}
+
+.search-button {
+    display: flex;
+    width: 64px;
+    border: none;
+    background-color: var(--bg-secondary);
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
 .mic-button {
     background-color: var(--bg-secondary);
 }
