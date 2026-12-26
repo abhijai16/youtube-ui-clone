@@ -120,3 +120,39 @@ header {
     font-size: 14px;
     font-weight: 500;
 }
+
+.notification-button {
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    position: relative;
+}
+
+.notification-button:hover {
+    background-color: var(--bg-hover);
+}
+
+.notification-button > img {
+    width: 24px;
+    height: 24px;
+}
+
+.notification-button > span {
+    background-color: #cc0000;
+    color: var(--text-primary);
+    font-size: 12px;
+    padding: 0 4px;
+    border-radius: 999px;
+    border: 2px solid var(--bg-primary);
+    position: absolute;
+    top: -2px;
+    right: -4px;
+}
