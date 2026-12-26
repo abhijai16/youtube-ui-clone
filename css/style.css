@@ -56,3 +56,16 @@ header {
     border-radius: 2px;
 }
 
+
+.header-left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.youtube-logo > img {
+    display: block;
+    width: 90px;
+    height: auto;
+}
