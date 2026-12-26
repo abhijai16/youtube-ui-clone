@@ -6,7 +6,7 @@
 }
 
 
-/* ==== Glabal Variables ==== */
+/* ==== Global Variables ==== */
 :root {
     --bg-primary: #0f0f0f;
     --bg-secondary: #272727;
@@ -54,6 +54,7 @@ header {
     height: 56px;
     padding: 0 16px;
     background-color: var(--bg-primary);
+    gap: 32px;
 }
 
 
@@ -197,4 +198,17 @@ header {
     height: 32px;
     border-radius: 50%;
     object-fit: cover;
+}
+
+.header-left,
+.header-right,
+.search-button,
+.mic-button {
+    flex-shrink: 0;
+}
+
+.header-center,
+.search-form,
+.search-input {
+    min-width: 0;
 }
