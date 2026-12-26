@@ -1,9 +1,12 @@
+/* ====CSS Reset==== */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+
+/* ====Glabal Variable==== */
 :root {
     --bg-primary: #0f0f0f;
     --bg-secondary: #272727;
@@ -14,12 +17,35 @@
     --accent-color: #ff0000;
 }
 
+
+/* ====Base Styles==== */
 body {
     background-color: var(--bg-primary);
     color: var(--text-primary);
     font-family: Arial, sans-serif;
 }
 
+
+/* ====Reusable Components==== */
+.icon-button {
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.icon-button:hover {
+    background-color: var(--bg-hover);
+}
+
+
+/* ====Header==== */
 header {
     display: flex;
     flex-direction: row;
@@ -30,23 +56,18 @@ header {
     background-color: var(--bg-primary);
 }
 
-.menu-button {
-    width: 40px;
-    height: 40px;
-    background-color: transparent;
+
+/* ====Header Left==== */
+.header-left {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
+    flex-direction: row;
     align-items: center;
-    gap: 4px;
-    border: none;
-    border-radius: 50%;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
+    gap: 16px;
 }
 
-.menu-button:hover {
-    background-color: var(--bg-hover);
+.menu-button {
+    flex-direction: column;
+    gap: 4px;
 }
 
 .menu-button > span {
@@ -54,14 +75,6 @@ header {
     height: 2px;
     background-color: var(--text-primary);
     border-radius: 2px;
-}
-
-
-.header-left {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    gap: 16px;
 }
 
 .youtube-logo {
@@ -84,6 +97,12 @@ header {
     color: var(--text-secondary);
 }
 
+
+/* ====Header Center==== */
+
+
+
+/* ====Header Right==== */
 .header-right {
     display: flex;
     flex-direction: row;
@@ -122,22 +141,7 @@ header {
 }
 
 .notification-button {
-    width: 40px;
-    height: 40px;
-    background-color: transparent;
-    border: none;
-    border-radius: 50%;
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
     position: relative;
-}
-
-.notification-button:hover {
-    background-color: var(--bg-hover);
 }
 
 .notification-button > img {
