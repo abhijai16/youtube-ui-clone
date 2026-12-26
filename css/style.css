@@ -6,7 +6,7 @@
 }
 
 
-/* ==== Glabal Variable ==== */
+/* ==== Glabal Variables ==== */
 :root {
     --bg-primary: #0f0f0f;
     --bg-secondary: #272727;
@@ -99,7 +99,9 @@ header {
 
 
 /* ==== Header Center ==== */
-
+.mic-button {
+    background-color: var(--bg-secondary);
+}
 
 
 /* ==== Header Right ==== */
