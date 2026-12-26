@@ -64,8 +64,22 @@ header {
     gap: 16px;
 }
 
+.youtube-logo {
+    position: relative;
+}
+
 .youtube-logo > img {
     display: block;
     width: 90px;
-    height: auto;
+    height: 24px;
+    object-fit: cover;
+}
+
+.country-code {
+    position: absolute;
+    top: -6px;
+    right: -14px;
+    font-size: 10px;
+    font-weight: 400;
+    color: var(--text-secondary);
 }
