@@ -103,7 +103,7 @@ header {
 
 /* ==== Header Center ==== */
 .header-center {
-    display: flex;  
+    display: flex;
     align-items: center;
     gap: 12px;
     max-width: 700px;
@@ -241,4 +241,19 @@ header {
 .notification-button > img {
     width: 24px;
     height: 24px;
+}
+
+
+/* ==== Responsive Design ==== */
+@media (max-width: 768px) {
+    header {
+        gap: 20px;
+        padding: 0 8px;
+    }
+
+    .header-left,
+    .header-center,
+    .header-right {
+        gap: 8px;
+    }
 }
