@@ -257,3 +257,31 @@ header {
         gap: 8px;
     }
 }
+
+@media (max-width: 600px) {
+    header {
+        gap: 12px;
+    }
+
+    .country-code,
+    .create-text,
+    .mic-button {
+        display: none;
+    }
+
+    .create-button {
+        width: 40px;
+        height: 40px;
+        padding: 0;
+        border-radius: 50%;
+    }
+
+    .search-button {
+        width: 48px;
+    }
+
+    .search-input {
+        padding: 0 12px;
+        font-size: 14px;
+    }
+}
